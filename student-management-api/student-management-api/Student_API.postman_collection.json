@@ -1,0 +1,47 @@
+{
+  "info": {
+    "name": "Student Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Register Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"name\": \"Arun Kumar\",\n  \"email\": \"arun@example.com\",\n  \"age\": 21,\n  \"course\": \"Computer Science\"\n}" },
+        "url": { "raw": "http://localhost:3000/api/students", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "students"] }
+      }
+    },
+    {
+      "name": "Get All Students",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:3000/api/students", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "students"] }
+      }
+    },
+    {
+      "name": "Get Student By ID",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "http://localhost:3000/api/students/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "students", "1"] }
+      }
+    },
+    {
+      "name": "Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"name\": \"Arun Kumar\",\n  \"email\": \"arun@example.com\",\n  \"age\": 22,\n  \"course\": \"Data Science\"\n}" },
+        "url": { "raw": "http://localhost:3000/api/students/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "students", "1"] }
+      }
+    },
+    {
+      "name": "Delete Student",
+      "request": {
+        "method": "DELETE",
+        "url": { "raw": "http://localhost:3000/api/students/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api", "students", "1"] }
+      }
+    }
+  ]
+}
